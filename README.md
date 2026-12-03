@@ -119,7 +119,7 @@ const inesh = {
 
 <p align="center">
   <a href="https://github.com/IneshAg">
-    <img src="https://sairaj2033-github-trophy.vercel.app/?username=IneshAg&theme=radical&column=7&wantAchieveSuperRank=true&wantMultipleLang=true&wantLongTimeAccount=true&wantNewAccount=true&wantMultipleOrganizations=true" alt="GitHub Trophies" />
+    <img src="https://sairaj2033-github-trophy.vercel.app/?username=IneshAg&theme=radical&column=7&rank=-UNKNOWN&wantAchieveSuperRank=true&wantMultipleLang=true&wantLongTimeAccount=true&wantNewAccount=true&wantMultipleOrganizations=true" alt="GitHub Trophies" />
   </a>
 </p>
 
