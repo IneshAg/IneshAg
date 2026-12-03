@@ -1,190 +1,158 @@
-<!-- ========================================================= -->
-<!--                    INESH AGARWAL / README                  -->
-<!-- ========================================================= -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=12,18,24,30,35&text=INESH%20AGARWAL&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=MOBILE%20%7C%20FULL-STACK%20%7C%20ML%20%7C%20BUILDER&descAlignY=63&descSize=16" width="100%" alt="Animated header"/>
+  <img width="100%" src="./assets/banner.png" alt="Inesh Agarwal Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=650&color=7CFFB2&center=true&vCenter=true&width=900&lines=I+build+things+that+actually+work.;MOBILE+%C3%97+FULL-STACK+%C3%97+ML+%C3%97+INSURTECH;Top+15+%2F+4%2C400%2B+teams+%E2%80%94+Guidewire+DEVTrails+2026;IDEA+%E2%86%92+DESIGN+%E2%86%92+BUILD+%E2%86%92+SHIP+%E2%86%92+REPEAT" alt="Animated typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=7CFFB2&center=true&vCenter=true&width=820&lines=Mobile+Developer+%7C+Full-Stack+Engineer+%7C+AI+%26+ML;Building+iOS%2C+Flutter+%26+Local-First+Desktop+Apps;Top+15+%2F+4%2C400%2B+Teams+%E2%80%94+Guidewire+DEVTrails+2026;Always+Shipping.+Always+Learning." alt="Animated typing" />
 </p>
+
+## 🎯 About Me
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+```typescript
+const inesh = {
+    role: "B.Tech CS Undergrad'28 @ SRMIST",
+    location: "Chennai, India 🇮🇳",
+
+    building: [
+        "iOS & Flutter Apps",
+        "Full-Stack & Local-First Systems",
+        "AI/ML & InsurTech Products"
+    ],
+
+    learning: [
+        "Swift & SwiftUI",
+        "System Design",
+        "Rust & Tauri",
+        "Cloud Architecture"
+    ],
+
+    tech: {
+        mobile: ["Swift", "SwiftUI", "Flutter", "Kotlin"],
+        frontend: ["React", "TypeScript", "Tailwind"],
+        backend: ["Node.js", "FastAPI", "PostgreSQL", "Supabase"],
+        ai: ["PyTorch", "Python"]
+    }
+};
+```
+
+<br />
+
+> *"First, solve the problem. Then, write the code."*  
+> — **John Johnson**
+
+</td>
+
+<td width="42%" align="center" valign="middle">
+
+<img src="https://64.media.tumblr.com/fe4f5cf2401ff266b34ef82791f11734/7e66e38f766b84c0-8a/s500x750/be2e2aca769f0a671dd8e32d55cae58f12e82460.gif" width="360" alt="Developer workspace" />
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## 📬 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/inesh-agarwal/">
+    <img src="https://img.shields.io/badge/LINKEDIN-1C1D21?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" height="30" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/IneshAg">
+    <img src="https://img.shields.io/badge/GITHUB-1C1D21?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" height="30" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="mailto:ineshag123@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-EMAIL-1C1D21?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" height="30" alt="Gmail" />
+  </a>
+</p>
+
+<br />
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,flutter,dart,react,ts,js,html,css,tailwind,nodejs,fastapi,python,java,c,cpp,rust,tauri,pytorch,postgres,sqlite,mongodb,supabase,git,github,figma,vscode&perline=14" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
+
+<br />
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="68%" src="https://github-readme-streak-stats-eight.vercel.app/?user=IneshAg&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IneshAg&theme=tokyonight" alt="GitHub Profile Details" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IneshAg&theme=tokyonight" alt="Top Languages by Repo" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=IneshAg&theme=tokyonight&utcOffset=5.5" alt="Commits UTC +5.50" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IneshAg&theme=tokyonight" alt="GitHub Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IneshAg&theme=tokyonight" alt="Top Languages by Commit" />
+</p>
+
+<br />
+
+## 🏆 GitHub Trophies
 
 <p align="center">
   <a href="https://github.com/IneshAg">
-    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/inesh-agarwal/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:ineshag123@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://sairaj2033-github-trophy.vercel.app/?username=IneshAg&theme=radical&column=7&wantAchieveSuperRank=true&wantMultipleLang=true&wantLongTimeAccount=true&wantNewAccount=true&wantMultipleOrganizations=true" alt="GitHub Trophies" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=IneshAg&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+<br />
 
----
-
-# 🧠 `WHO_AM_I()`
-
-
-B.Tech Computer Science @ SRMIST Chennai (2024–2028)
-
-I don't build **"tutorial projects."**
-
-I build things that start with:
-
-> **"what if we actually shipped this?"**
-
-Then the pipeline kicks in:
-
-`IDEA → ARCHITECTURE → CODE → CHAOS → DEBUG → DEPLOY → ITERATE`
-
-Currently building iOS apps, Flutter systems, and ML-powered fintech products.
-I like problems that don't have a Stack Overflow answer.
-
----
-
-# ⚡ `CURRENTLY_IN_THE_LAB`
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=1800&pause=450&color=00F7FF&center=true&vCenter=true&width=820&lines=%3E+Learning+Swift+%2B+SwiftUI...;%3E+Building+iOS+apps...;%3E+Exploring+ML+for+fintech...;%3E+Status%3A+still+shipping." alt="Animated build status"/>
-</p>
-
-| 🔭 Building | 🧠 Learning | 🤝 Open To |
-|---|---|---|
-| iOS apps, Flutter systems, ML-powered dashboards | Swift, SwiftUI, System Design, Cloud | Internships, open source, hackathons, ambitious builds |
-
----
-
-# 🚀 `TOP_PROJECTS`
-
-| 🚀 Project | 🔗 Repo | 🧩 Stack | 📌 |
-|:---|:---:|:---|:---|
-| **Hustlr** | [![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white)](https://github.com/IneshAg/Hustlr_) | Flutter, Node.js, Supabase, Python, PostgreSQL | 🏆 Top 15 / 4,400+ teams |
-| **Finsight** | [![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white)](https://github.com/IneshAg/Finsight) | React, FastAPI, SQLite, ML | 💹 Finance + ML |
-| **CIFAR-10 Classifier** | [![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white)](https://github.com/IneshAg/CIFAR) | Python, PyTorch, CNN | 🤖 Deep Learning |
-
----
-
-# 🏆 `HIGHLIGHTS`
-
-```text
-🥇  Top 15 / 4,400+ teams  →  Guidewire DEVTrails 2026 (National InsurTech Hackathon)
-📱  Selected                →  2-Semester iOS Developer Program via INSPIRE Bootcamp
-⭐  Super Contributor       →  Hacktoberfest, DigitalOcean
-🎯  Core Organizer          →  Techformers 1.0 (1,900+ participants)
-📸  Visual Contributor      →  DevFest SRM, Google Developer Groups on Campus
-```
-
----
-
-# 🧬 `TECH_LOADOUT`
-
-### ⚔️ Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,c,cpp,dart,swift" alt="Languages"/>
-</p>
-
-### 🎨 Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,react,html,css" alt="Frontend and Mobile"/>
-</p>
-
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,postgres,sqlite,mongodb" alt="Backend"/>
-</p>
-
-### 🤖 AI / ML
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,python" alt="AI ML"/>
-</p>
-
-### 🛠️ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode" alt="Tools"/>
-</p>
-
----
-
-# 📊 `DEVELOPER_TELEMETRY`
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=IneshAg&theme=tokyonight&hide_border=true"
-    width="680"
-    alt="GitHub contribution streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IneshAg&theme=tokyonight"
-    width="88%"
-    alt="GitHub profile activity summary"
-  />
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IneshAg&theme=tokyonight"
-        width="400"
-        alt="Top Languages by Repository"
-      />
-    </td>
-    <td align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IneshAg&theme=tokyonight"
-        width="400"
-        alt="Top Languages by Commit"
-      />
-    </td>
-  </tr>
-</table>
-
----
-
-# 📡 `ACTIVITY_SIGNAL`
+## 📈 Contribution Graph
 
 <p align="center">
   <a href="https://github.com/IneshAg/IneshAg/actions/workflows/activity-graph.yml">
-    <img src="https://raw.githubusercontent.com/IneshAg/IneshAg/output/activity-graph.svg" width="95%" alt="GitHub activity graph"/>
+    <img width="100%" src="https://raw.githubusercontent.com/IneshAg/IneshAg/output/activity-graph.svg" alt="GitHub Activity Graph" />
   </a>
 </p>
 
----
+<br />
 
-# 🌐 `ESTABLISH_CONNECTION`
+## 📋 GitHub Profile Summary
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/inesh-agarwal/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:ineshag123@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <img height="32" src="https://komarev.com/ghpvc/?username=IneshAg&label=PROFILE+VIEWS&style=for-the-badge&labelColor=181717&color=8B5CF6" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=1700&pause=600&color=7CFFB2&center=true&vCenter=true&width=780&lines=Got+a+problem%3F;Got+a+wild+idea%3F;Want+to+build+something+that+doesn't+exist+yet%3F;open_connection()%3B" alt="Connection animation"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=gradient&customColorList=12,18,24,30,35&section=footer&animation=twinkling" width="100%" alt="Animated footer"/>
+  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=REPOSITORIES&labelColor=181717&color=F43F5E&query=public_repos&url=https://api.github.com/users/IneshAg" alt="Repositories" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/github/followers/IneshAg?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=181717&color=38BDF8" alt="Followers" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/github/stars/IneshAg?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=181717&color=22C55E" alt="Stars" />
 </p>
 
 <p align="center">
-  <b>BUILD → BREAK → LEARN → SHIP → REPEAT</b>
-  <br/>
-  <sub>Still exploring. Still building. Still shipping.</sub>
+  <i>"Build → Break → Learn → Ship → Repeat"</i> 🚀
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=gradient&customColorList=12,18,24,30,35&animation=twinkling&text=Thanks%20for%20Visiting!&fontSize=24&fontColor=ffffff" alt="Animated footer" />
 </p>
